@@ -15,7 +15,7 @@ purposes and real-world application development.
 ### 1. [Getting Started](./Getting-Started)
 
 - [Installation](./Installation)
-- Basic Setup
+- [Basic Usage](./Basic-Usage)
 - First Steps with PacketJS
 
 ### 2. [Core Concepts](./Core-Concepts)
