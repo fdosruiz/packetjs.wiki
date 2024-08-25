@@ -34,8 +34,9 @@ container.middleware.add('Service', (next, context, args) => {
 > Internally, if the `next()` function is called with empty arguments, it will use the default arguments from the
 > service method instead.
 
-> See **[Middleware Considerations](#service-middleware-considerations)** for more information about using the container
-> inside a middleware.
+> See
+> **[Middleware Considerations](https://github.com/fdosruiz/packetjs/wiki/Service-Middleware-Considerations)** for more
+> information about using the container inside a middleware.
 
 ### `middleware.addGlobal(middleware, options)`
 
@@ -61,5 +62,6 @@ container.middleware.addGlobal((next, context, args) => {
 
 > Global middleware, which have higher priority than service middleware, are always executed first.
 
-> See **[Global Middleware Considerations](#global-middleware-considerations)** for more information about using the
-> container inside a global middleware.
+> See
+> **[Global Middleware Considerations](https://github.com/fdosruiz/packetjs/wiki/Global-Middleware-Considerations)** for
+> more information about using the container inside a global middleware.

@@ -9,8 +9,9 @@ to the service execution as possible.
 
 ![js-cache-middleware.png](resources/cache-middleware.png)
 
-> See **[Pure Functions Considerations](#caching-and-pure-functions-considerations)** for more information about using
-> the caching system with non-pure functions.
+> See
+> **[Pure Functions Considerations](https://github.com/fdosruiz/packetjs/wiki/Caching-and-Pure-Functions-Considerations)
+** for more information about using the caching system with non-pure functions.
 
 ### Caching all methods
 
