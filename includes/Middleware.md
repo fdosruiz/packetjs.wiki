@@ -27,5 +27,6 @@ logic and manipulate the response after it is received.
 > The middleware only intercept calls to methods or functions of previously instantiated services. But, they do not
 > intercept service instantiation.
 >
-> Middleware with a higher priority value is executed first. Conversely, if you need to create middleware that runs
+> The middleware with a higher priority value runs first. Conversely, if you need to create a middleware that runs
 > closer to the service execution, assign it a lower priority value. Note that the priority value must be an integer.
+> Negative values are also allowed.

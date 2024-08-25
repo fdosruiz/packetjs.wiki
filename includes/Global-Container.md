@@ -8,6 +8,8 @@ import { Container } from 'packetjs-di';
 const globalContainer = Container.getContainer();
 ```
 
+> Note that `getContainer()` method is a static method of the `Container` class.
+
 You can also get the global container using the import statement:
 
 ```javascript

@@ -10,6 +10,6 @@ Before submitting a new issue, we encourage you to search through the existing i
 been reported or discussed. This helps reduce duplicates and allows us to address concerns more efficiently.
 
 For any other questions or inquiries, you can also reach out to the maintainers directly through the GitHub discussion
-board or contact email if available.
+board.
 
 We appreciate your feedback and contributions to making `packetjs` even better!

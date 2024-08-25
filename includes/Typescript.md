@@ -32,10 +32,10 @@ The `getAll<T>()` method returns an object with the following structure:
 ```typescript
 {
   Service1: () => { // Logic for the registered service 1 };
-    Service2: () => { // Logic for the registered service 2 };
-    ...
-    ...
-    }
+  Service2: () => { // Logic for the registered service 2 };
+  ...
+  ...
+}
 ```
 
 So, to define the type of each service, you can do the following:

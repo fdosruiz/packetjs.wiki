@@ -35,7 +35,7 @@ container.middleware.add('Service', (next, context, args) => {
 > service method instead.
 
 > See
-> **[Middleware Considerations](https://github.com/fdosruiz/packetjs/wiki/Service-Middleware-Considerations)** for more
+> [**Middleware Considerations**](https://github.com/fdosruiz/packetjs/wiki/Service-Middleware-Considerations) for more
 > information about using the container inside a middleware.
 
 ### `middleware.addGlobal(middleware, options)`
@@ -63,5 +63,5 @@ container.middleware.addGlobal((next, context, args) => {
 > Global middleware, which have higher priority than service middleware, are always executed first.
 
 > See
-> **[Global Middleware Considerations](https://github.com/fdosruiz/packetjs/wiki/Global-Middleware-Considerations)** for
+> [**Global Middleware Considerations**](https://github.com/fdosruiz/packetjs/wiki/Global-Middleware-Considerations) for
 > more information about using the container inside a global middleware.

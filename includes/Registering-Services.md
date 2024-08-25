@@ -21,7 +21,7 @@ container.add('useCustomHook', () => useCustomHook());
 > Note that the service statement must be wrapped in a callback function, and in both cases, should return an instance
 > of the class or the function.
 
-> See **[React Considerations](https://github.com/fdosruiz/packetjs/wiki/React-Hooks-Considerations)** for more
+> See [**React Considerations**](https://github.com/fdosruiz/packetjs/wiki/React-Hooks-Considerations) for more
 > information about React hooks and singleton option.
 
 By default, the singleton option is enabled. To disable it, use the `singleton` option:
