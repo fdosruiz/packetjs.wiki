@@ -1,6 +1,6 @@
 # Packet.js DI
 
-![packet.js di](resources/packetjs.png)
+![packet.js di](https://raw.githubusercontent.com/fdosruiz/packetjs/main/resources/packetjs.png)
 
 [![node](https://img.shields.io/badge/node-%3E=8.6.0-green)](https://www.npmjs.com/package/packetjs-di)
 [![install size](https://packagephobia.com/badge?p=packetjs-di)](https://packagephobia.com/result?p=packetjs-di)

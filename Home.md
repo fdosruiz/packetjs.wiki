@@ -39,6 +39,7 @@ purposes and real-world application development.
 ### 5. Examples and Use Cases
 
 - [Middleware Example Using Axios](./Middleware-Example-Using-Axios)
+- [Practical examples of how to use Packet.js in various scenarios](./Practical-Examples)
 
 ### 6. Contributing
 
