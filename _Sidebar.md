@@ -20,22 +20,35 @@
 - [Middleware](./Middleware)
 - [Registering Middleware](./Registering-Middleware)
 
-## 4. API Reference
+## 4. Typescript
+
+- [Typescript](./Typescript)
+
+## 5. Caching and Memoization
+
+- [Caching/Memoization](./Caching-Memoization)
+
+## 6. Considerations
+
+- [Considerations](./Considerations)
+
+## 7. API Reference
 
 - [API](./API-Reference)
 
-## 5. Examples and Use Cases
+## 8. Examples and Use Cases
 
 - [Middleware Example Using Axios](./Middleware-Example-Using-Axios)
+- [Practical examples of how to use Packet.js in various scenarios](./Practical-Examples)
 
-## 6. Contributing
+## 9. Contributing
 
 - [Contributing](https://github.com/fdosruiz/packetjs/blob/main/CONTRIBUTING.md)
 
-## 7. Support
+## 10. Support
 
 - [Submit an Issue](https://github.com/fdosruiz/packetjs/issues)
 
-## 8. FAQ
+## 11. FAQ
 
 - [Discussion Board](https://github.com/fdosruiz/packetjs/discussions)
