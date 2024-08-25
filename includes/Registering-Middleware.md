@@ -42,7 +42,7 @@ container.middleware.add('Service', (next, context, args) => {
 
 Global middleware are similar to service middleware, but they are applied to all the services in the container.
 
-![js-global-middleware.png](resources/global-middleware.png)
+![js-global-middleware.png](https://raw.githubusercontent.com/fdosruiz/packetjs/main/resources/global-middleware.png)
 
 The signature of `addGlobal()` method is similar to `add()` method, without the `key` parameter:
 

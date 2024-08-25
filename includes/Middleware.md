@@ -3,7 +3,7 @@
 The concept of middleware remains similar to other frameworks like Express, but it is adapted to intercept and modify
 the requests and responses of each of the container's services, instead of handling HTTP requests.
 
-![js-service-middleware.png](resources/service-middleware.png)
+![js-service-middleware.png](https://raw.githubusercontent.com/fdosruiz/packetjs/main/resources/service-middleware.png)
 
 ### **Middleware Stack**
 

@@ -7,7 +7,7 @@ applications that make multiple calls to methods or functions that perform the s
 The caching system is implemented on a middleware with the lowest priority, allowing the middleware to execute as close
 to the service execution as possible.
 
-![js-cache-middleware.png](resources/cache-middleware.png)
+![js-cache-middleware.png](https://raw.githubusercontent.com/fdosruiz/packetjs/main/resources/cache-middleware.png)
 
 > See
 > [**Pure Functions Considerations**](https://github.com/fdosruiz/packetjs/wiki/Caching-and-Pure-Functions-Considerations)
