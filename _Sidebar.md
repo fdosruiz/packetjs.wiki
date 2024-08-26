@@ -1,4 +1,4 @@
-# Packet.js DI Wiki
+# [Packet.js DI Wiki](./Home)
 
 ## 1. Getting Started
 
