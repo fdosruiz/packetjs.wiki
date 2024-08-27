@@ -1,3 +1,88 @@
+## 1. Getting Started
+
+- [Introduction][Introduction]
+- [Installation][Installation]
+- [Importing][Importing]
+- [Basic Usage][Basic Usage]
+- [Global Container][Global Container]
+
+## 2. Core Concepts
+
+- [Registering Services][Registering Services]
+- [Getting Services][Getting Services]
+  - [`get(key, options)`][Getting Services Get]
+  - [`getAll(options)`][Getting Services GetAll]
+  - [`getFactory(key, options)`][Getting Services GetFactory]
+- [Adding Properties][Adding Properties]
+- [Injecting Dependencies][Injecting Dependencies]
+
+## 3. Middleware
+
+- [Middleware][Middleware]
+  - [Middleware Stack][Middleware Stack]
+  - [Next Function][Middleware Next Function]
+  - [Interception and Modification][Middleware Interception and Modification]
+- [Registering Middleware][Registering Middleware]
+  - [`middleware.add(key, middleware, options)`][Registering Middleware Add]
+  - [`middleware.addGlobal(middleware, options)`][Registering Middleware AddGlobal]
+
+
+## 4. Caching and Memoization
+
+- [Caching/Memoization][Caching-Memoization]
+  - [Caching All Methods][Caching All Methods]
+  - [Caching Only For Specific Methods][Caching Only For Specific Methods]
+  - [Caching All Methods Except Specific Ones][Caching All Methods Except Specific Ones]
+  - [No Caching][No Caching]
+
+## 5. Typescript
+
+- [Typescript][Typescript]
+  - [`get<T>(key, options)`][Typescript Get]
+  - [`getFactory<T>(key, options)`][Typescript GetFactory]
+  - [`getAll<T>(options)`][Typescript GetAll]
+  - [`getProps<T>()`][Typescript GetProps]
+
+## 6. Considerations
+
+- [Considerations][Considerations]
+
+## 7. API Reference
+
+- [API Reference][API-Reference]
+  - [Container API][Container API]
+  - [Middleware API][Middleware API]
+
+## 8. Examples and Use Cases
+
+- [Middleware Example Using Axios][Middleware-Example-Using-Axios]
+- [Practical examples of how to use Packet.js in various scenarios][Practical-Examples]
+
+## 9. Contributing
+
+We welcome contributions from the community! Whether it's reporting a bug, suggesting a feature, or contributing code,
+your involvement is key to making Packet.js better. Please check out this section for more details.
+
+- [Contributing][Contributing]
+
+## 10. Support
+
+If you encounter any issues or bugs while using `packetjs`, or if you have any feature requests, please feel free to
+open an issue in our GitHub repository. You can report issues, track progress, and engage in discussions with the
+community via the following link:
+
+- [Submit an Issue][Submit-an-Issue]
+
+## 11. FAQ
+
+If you have any questions or need further assistance, feel free to reach out via the discussion board.
+
+- [Discussion Board][Discussion-Board]
+
+## 12. License
+
+- [MIT License][License]
+
 [Home]: https://github.com/fdosruiz/packetjs/wiki/Home
 [Introduction]: https://github.com/fdosruiz/packetjs/wiki/Introduction
 [Installation]: https://github.com/fdosruiz/packetjs/wiki/Installation

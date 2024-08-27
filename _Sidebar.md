@@ -62,13 +62,22 @@
 
 ## 9. Contributing
 
+We welcome contributions from the community! Whether it's reporting a bug, suggesting a feature, or contributing code,
+your involvement is key to making Packet.js better. Please check out this section for more details.
+
 - [Contributing][Contributing]
 
 ## 10. Support
 
+If you encounter any issues or bugs while using `packetjs`, or if you have any feature requests, please feel free to
+open an issue in our GitHub repository. You can report issues, track progress, and engage in discussions with the
+community via the following link:
+
 - [Submit an Issue][Submit-an-Issue]
 
 ## 11. FAQ
+
+If you have any questions or need further assistance, feel free to reach out via the discussion board.
 
 - [Discussion Board][Discussion-Board]
 
@@ -116,3 +125,4 @@
 [Submit-an-Issue]: https://github.com/fdosruiz/packetjs/issues
 [Discussion-Board]: https://github.com/fdosruiz/packetjs/discussions
 [License]: https://github.com/fdosruiz/packetjs/blob/main/LICENSE
+
