@@ -41,7 +41,7 @@ container.middleware.add('axios', async (next, context, args) => {
   const response: AxiosResponse = await next(args);
 
   // Here we can modify the response
-  if (methodName === 'get' && response.status === 200) {
+  if (methodName === 'get' && response.status === 200 && response.config.url === '/comments') {
     const { data: comments }: { data: Comments[] } = response;
 
     // Get the Helper from the container

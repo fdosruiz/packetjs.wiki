@@ -8,7 +8,7 @@ These examples are made using [vite](https://vitejs.dev/) with React, Vanilla Ja
 
 ### Steps to run the examples
 
-To run the examples, you will need to install the dependencies and run the command `npm run dev` in each directory.
+To run the examples, you will need to install the dependencies and run the command `npm run dev` for each example.
 
 ```bash
 npm install

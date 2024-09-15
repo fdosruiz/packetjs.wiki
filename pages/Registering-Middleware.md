@@ -35,8 +35,8 @@ container.middleware.add('Service', (next, context, args) => {
 > service method instead.
 
 > See
-> [**Middleware Considerations**](https://github.com/fdosruiz/packetjs/wiki/Service-Middleware-Considerations) for more
-> information about using the container inside a middleware.
+> [**Service Middleware Considerations**](https://github.com/fdosruiz/packetjs/wiki/Service-Middleware-Considerations)
+> for more information about using the container inside a middleware.
 
 ### `middleware.addGlobal(middleware, options)`
 

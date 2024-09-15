@@ -13,7 +13,10 @@ const globalContainer = Container.getContainer();
 You can also get the global container using the import statement:
 
 ```javascript
-// Import the global container as the variable packetJsDi
+// Import the global container using CommonJS modules
+const { default: packetJsDi } = require('packetjs-di');
+
+// Import the global container using ES6 imports
 import packetJsDi from 'packetjs-di';
 ```
 
